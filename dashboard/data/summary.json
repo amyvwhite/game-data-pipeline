@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:27:08+00:00",
+  "generated_at": "2026-12-24T07:43:57+00:00",
   "run_date": "2026-12-24",
   "is_sample": false,
   "groups": {
@@ -17,9 +17,9 @@
     "1091500": "Competitor"
   },
   "coverage": {
-    "snapshots": 1191,
+    "snapshots": 1202,
     "first_snapshot": "2026-11-18T18:14:57.195867+00:00",
-    "last_snapshot": "2026-12-24T01:23:26.610159+00:00",
+    "last_snapshot": "2026-12-24T07:41:02.840360+00:00",
     "days_collected": 37
   },
   "daily_players": [
@@ -230,8 +230,8 @@
       "app_id": 271590,
       "name": "Grand Theft Auto V Legacy",
       "snapshot_date": "2026-12-24",
-      "avg_players": 26607.0,
-      "max_players": 26607
+      "avg_players": 29915.5,
+      "max_players": 33224
     },
     {
       "app_id": 289070,
@@ -440,8 +440,8 @@
       "app_id": 289070,
       "name": "Sid Meier\u2019s Civilization\u00ae VI",
       "snapshot_date": "2026-12-24",
-      "avg_players": 21715.0,
-      "max_players": 21715
+      "avg_players": 22943.5,
+      "max_players": 24172
     },
     {
       "app_id": 1091500,
@@ -650,7 +650,7 @@
       "app_id": 1091500,
       "name": "Cyberpunk 2077",
       "snapshot_date": "2026-12-24",
-      "avg_players": 40386.0,
+      "avg_players": 37513.5,
       "max_players": 40386
     },
     {
@@ -860,7 +860,7 @@
       "app_id": 1174180,
       "name": "Red Dead Redemption 2",
       "snapshot_date": "2026-12-24",
-      "avg_players": 35959.0,
+      "avg_players": 34373.5,
       "max_players": 35959
     },
     {
@@ -1070,7 +1070,7 @@
       "app_id": 1285190,
       "name": "Borderlands 4",
       "snapshot_date": "2026-12-24",
-      "avg_players": 4137.0,
+      "avg_players": 3503.5,
       "max_players": 4137
     },
     {
@@ -1280,7 +1280,7 @@
       "app_id": 1295660,
       "name": "Sid Meier's Civilization VII",
       "snapshot_date": "2026-12-24",
-      "avg_players": 6824.0,
+      "avg_players": 5978.0,
       "max_players": 6824
     },
     {
@@ -1490,7 +1490,7 @@
       "app_id": 1938090,
       "name": "Call of Duty\u00ae",
       "snapshot_date": "2026-12-24",
-      "avg_players": 64277.0,
+      "avg_players": 55862.0,
       "max_players": 64277
     },
     {
@@ -1700,8 +1700,8 @@
       "app_id": 3159330,
       "name": "Assassin\u2019s Creed Shadows",
       "snapshot_date": "2026-12-24",
-      "avg_players": 1563.0,
-      "max_players": 1563
+      "avg_players": 1598.5,
+      "max_players": 1634
     },
     {
       "app_id": 3240220,
@@ -1910,8 +1910,8 @@
       "app_id": 3240220,
       "name": "Grand Theft Auto V Enhanced",
       "snapshot_date": "2026-12-24",
-      "avg_players": 28814.0,
-      "max_players": 28814
+      "avg_players": 36996.0,
+      "max_players": 45178
     },
     {
       "app_id": 3405690,
@@ -2120,7 +2120,7 @@
       "app_id": 3405690,
       "name": "EA SPORTS FC\u2122 26",
       "snapshot_date": "2026-12-24",
-      "avg_players": 13131.0,
+      "avg_players": 11018.5,
       "max_players": 13131
     },
     {
@@ -2330,8 +2330,8 @@
       "app_id": 3472040,
       "name": "NBA 2K26",
       "snapshot_date": "2026-12-24",
-      "avg_players": 3070.0,
-      "max_players": 3070
+      "avg_players": 4333.0,
+      "max_players": 5596
     }
   ],
   "latest_prices": [
@@ -2562,15 +2562,15 @@
     {
       "snapshot_date": "2026-12-24",
       "publisher_group": "Take-Two",
-      "avg_players": 127126.0,
-      "share_pct": 51.6,
+      "avg_players": 138043.0,
+      "share_pct": 56.6,
       "rank_that_day": 1
     },
     {
       "snapshot_date": "2026-12-24",
       "publisher_group": "Competitor",
-      "avg_players": 119357.0,
-      "share_pct": 48.4,
+      "avg_players": 105993.0,
+      "share_pct": 43.4,
       "rank_that_day": 2
     },
     {
@@ -3082,8 +3082,8 @@
     {
       "app_id": 271590,
       "local_hour": 0,
-      "avg_players": 36222.0,
-      "samples": 2
+      "avg_players": 39592.0,
+      "samples": 1
     },
     {
       "app_id": 271590,
@@ -3094,8 +3094,8 @@
     {
       "app_id": 271590,
       "local_hour": 2,
-      "avg_players": 36755.0,
-      "samples": 3
+      "avg_players": 35872.0,
+      "samples": 4
     },
     {
       "app_id": 271590,
@@ -3220,8 +3220,8 @@
     {
       "app_id": 289070,
       "local_hour": 0,
-      "avg_players": 23358.0,
-      "samples": 2
+      "avg_players": 27259.0,
+      "samples": 1
     },
     {
       "app_id": 289070,
@@ -3232,8 +3232,8 @@
     {
       "app_id": 289070,
       "local_hour": 2,
-      "avg_players": 24589.0,
-      "samples": 3
+      "avg_players": 24485.0,
+      "samples": 4
     },
     {
       "app_id": 289070,
@@ -3358,8 +3358,8 @@
     {
       "app_id": 1091500,
       "local_hour": 0,
-      "avg_players": 48938.0,
-      "samples": 2
+      "avg_players": 54616.0,
+      "samples": 1
     },
     {
       "app_id": 1091500,
@@ -3370,8 +3370,8 @@
     {
       "app_id": 1091500,
       "local_hour": 2,
-      "avg_players": 37544.0,
-      "samples": 3
+      "avg_players": 36818.0,
+      "samples": 4
     },
     {
       "app_id": 1091500,
@@ -3496,8 +3496,8 @@
     {
       "app_id": 1174180,
       "local_hour": 0,
-      "avg_players": 45113.0,
-      "samples": 2
+      "avg_players": 50798.0,
+      "samples": 1
     },
     {
       "app_id": 1174180,
@@ -3508,8 +3508,8 @@
     {
       "app_id": 1174180,
       "local_hour": 2,
-      "avg_players": 35880.0,
-      "samples": 3
+      "avg_players": 35107.0,
+      "samples": 4
     },
     {
       "app_id": 1174180,
@@ -3634,8 +3634,8 @@
     {
       "app_id": 1285190,
       "local_hour": 0,
-      "avg_players": 1939.0,
-      "samples": 2
+      "avg_players": 2192.0,
+      "samples": 1
     },
     {
       "app_id": 1285190,
@@ -3646,8 +3646,8 @@
     {
       "app_id": 1285190,
       "local_hour": 2,
-      "avg_players": 2518.0,
-      "samples": 3
+      "avg_players": 2606.0,
+      "samples": 4
     },
     {
       "app_id": 1285190,
@@ -3772,8 +3772,8 @@
     {
       "app_id": 1295660,
       "local_hour": 0,
-      "avg_players": 4894.0,
-      "samples": 2
+      "avg_players": 5528.0,
+      "samples": 1
     },
     {
       "app_id": 1295660,
@@ -3784,8 +3784,8 @@
     {
       "app_id": 1295660,
       "local_hour": 2,
-      "avg_players": 4940.0,
-      "samples": 3
+      "avg_players": 4988.0,
+      "samples": 4
     },
     {
       "app_id": 1295660,
@@ -3910,8 +3910,8 @@
     {
       "app_id": 1938090,
       "local_hour": 0,
-      "avg_players": 65096.0,
-      "samples": 2
+      "avg_players": 76565.0,
+      "samples": 1
     },
     {
       "app_id": 1938090,
@@ -3922,8 +3922,8 @@
     {
       "app_id": 1938090,
       "local_hour": 2,
-      "avg_players": 52732.0,
-      "samples": 3
+      "avg_players": 51411.0,
+      "samples": 4
     },
     {
       "app_id": 1938090,
@@ -4048,8 +4048,8 @@
     {
       "app_id": 3159330,
       "local_hour": 0,
-      "avg_players": 1132.0,
-      "samples": 2
+      "avg_players": 1506.0,
+      "samples": 1
     },
     {
       "app_id": 3159330,
@@ -4060,8 +4060,8 @@
     {
       "app_id": 3159330,
       "local_hour": 2,
-      "avg_players": 1686.0,
-      "samples": 3
+      "avg_players": 1673.0,
+      "samples": 4
     },
     {
       "app_id": 3159330,
@@ -4186,8 +4186,8 @@
     {
       "app_id": 3240220,
       "local_hour": 0,
-      "avg_players": 59842.0,
-      "samples": 2
+      "avg_players": 69405.0,
+      "samples": 1
     },
     {
       "app_id": 3240220,
@@ -4198,8 +4198,8 @@
     {
       "app_id": 3240220,
       "local_hour": 2,
-      "avg_players": 53802.0,
-      "samples": 3
+      "avg_players": 51646.0,
+      "samples": 4
     },
     {
       "app_id": 3240220,
@@ -4324,8 +4324,8 @@
     {
       "app_id": 3405690,
       "local_hour": 0,
-      "avg_players": 11571.0,
-      "samples": 2
+      "avg_players": 13722.0,
+      "samples": 1
     },
     {
       "app_id": 3405690,
@@ -4336,8 +4336,8 @@
     {
       "app_id": 3405690,
       "local_hour": 2,
-      "avg_players": 9298.0,
-      "samples": 3
+      "avg_players": 9200.0,
+      "samples": 4
     },
     {
       "app_id": 3405690,
@@ -4462,8 +4462,8 @@
     {
       "app_id": 3472040,
       "local_hour": 0,
-      "avg_players": 7234.0,
-      "samples": 2
+      "avg_players": 8770.0,
+      "samples": 1
     },
     {
       "app_id": 3472040,
@@ -4474,8 +4474,8 @@
     {
       "app_id": 3472040,
       "local_hour": 2,
-      "avg_players": 6295.0,
-      "samples": 3
+      "avg_players": 6121.0,
+      "samples": 4
     },
     {
       "app_id": 3472040,
@@ -4606,7 +4606,7 @@
       "peak_avg_players": 111548.0,
       "quiet_hour_toronto": 20,
       "quiet_avg_players": 38878.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 1938090,
@@ -4615,7 +4615,7 @@
       "peak_avg_players": 83762.0,
       "quiet_hour_toronto": 1,
       "quiet_avg_players": 46967.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 271590,
@@ -4624,7 +4624,7 @@
       "peak_avg_players": 75260.0,
       "quiet_hour_toronto": 1,
       "quiet_avg_players": 30931.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 1174180,
@@ -4633,7 +4633,7 @@
       "peak_avg_players": 73020.0,
       "quiet_hour_toronto": 1,
       "quiet_avg_players": 31638.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 1091500,
@@ -4642,7 +4642,7 @@
       "peak_avg_players": 71876.0,
       "quiet_hour_toronto": 1,
       "quiet_avg_players": 33960.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 289070,
@@ -4651,7 +4651,7 @@
       "peak_avg_players": 37207.0,
       "quiet_hour_toronto": 19,
       "quiet_avg_players": 20207.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 3405690,
@@ -4660,7 +4660,7 @@
       "peak_avg_players": 21424.0,
       "quiet_hour_toronto": 1,
       "quiet_avg_players": 8620.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 3472040,
@@ -4669,7 +4669,7 @@
       "peak_avg_players": 11449.0,
       "quiet_hour_toronto": 17,
       "quiet_avg_players": 2848.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 1295660,
@@ -4678,7 +4678,7 @@
       "peak_avg_players": 8911.0,
       "quiet_hour_toronto": 5,
       "quiet_avg_players": 4324.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 1285190,
@@ -4687,7 +4687,7 @@
       "peak_avg_players": 4646.0,
       "quiet_hour_toronto": 5,
       "quiet_avg_players": 1490.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     },
     {
       "app_id": 3159330,
@@ -4696,7 +4696,7 @@
       "peak_avg_players": 2921.0,
       "quiet_hour_toronto": 23,
       "quiet_avg_players": 940.0,
-      "snapshots_used": 80.0
+      "snapshots_used": 81.0
     }
   ],
   "sale_impact": [
@@ -4706,9 +4706,9 @@
       "sale_days": 20,
       "full_price_days": 17,
       "max_discount": 67,
-      "avg_players_on_sale": 3529.0,
+      "avg_players_on_sale": 3497.0,
       "avg_players_full_price": 2546.0,
-      "sale_uplift_pct": 38.6
+      "sale_uplift_pct": 37.3
     },
     {
       "app_id": 3159330,
@@ -4716,9 +4716,9 @@
       "sale_days": 14,
       "full_price_days": 23,
       "max_discount": 60,
-      "avg_players_on_sale": 1970.0,
+      "avg_players_on_sale": 1972.0,
       "avg_players_full_price": 1484.0,
-      "sale_uplift_pct": 32.8
+      "sale_uplift_pct": 32.9
     },
     {
       "app_id": 1174180,
@@ -4726,9 +4726,9 @@
       "sale_days": 21,
       "full_price_days": 16,
       "max_discount": 75,
-      "avg_players_on_sale": 56009.0,
+      "avg_players_on_sale": 55933.0,
       "avg_players_full_price": 45005.0,
-      "sale_uplift_pct": 24.5
+      "sale_uplift_pct": 24.3
     },
     {
       "app_id": 1295660,
@@ -4736,9 +4736,9 @@
       "sale_days": 21,
       "full_price_days": 16,
       "max_discount": 50,
-      "avg_players_on_sale": 6825.0,
+      "avg_players_on_sale": 6785.0,
       "avg_players_full_price": 6258.0,
-      "sale_uplift_pct": 9.1
+      "sale_uplift_pct": 8.4
     },
     {
       "app_id": 289070,
@@ -4746,9 +4746,9 @@
       "sale_days": 20,
       "full_price_days": 17,
       "max_discount": 90,
-      "avg_players_on_sale": 26068.0,
+      "avg_players_on_sale": 26129.0,
       "avg_players_full_price": 25065.0,
-      "sale_uplift_pct": 4.0
+      "sale_uplift_pct": 4.2
     },
     {
       "app_id": 1091500,
@@ -4756,9 +4756,9 @@
       "sale_days": 20,
       "full_price_days": 17,
       "max_discount": 70,
-      "avg_players_on_sale": 60319.0,
+      "avg_players_on_sale": 60175.0,
       "avg_players_full_price": 58738.0,
-      "sale_uplift_pct": 2.7
+      "sale_uplift_pct": 2.4
     },
     {
       "app_id": 3240220,
@@ -4766,9 +4766,9 @@
       "sale_days": 31,
       "full_price_days": 6,
       "max_discount": 56,
-      "avg_players_on_sale": 65055.0,
+      "avg_players_on_sale": 65319.0,
       "avg_players_full_price": 71071.0,
-      "sale_uplift_pct": -8.5
+      "sale_uplift_pct": -8.1
     }
   ],
   "anomalies": [
@@ -5061,7 +5061,7 @@
     {
       "app_id": -6,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 46112.0,
+      "avg_viewers": 35873.0,
       "max_viewers": 46112
     },
     {
@@ -5241,8 +5241,8 @@
     {
       "app_id": 289070,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 175.0,
-      "max_viewers": 175
+      "avg_viewers": 194.0,
+      "max_viewers": 213
     },
     {
       "app_id": 1091500,
@@ -5421,7 +5421,7 @@
     {
       "app_id": 1091500,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 1083.0,
+      "avg_viewers": 856.0,
       "max_viewers": 1083
     },
     {
@@ -5601,7 +5601,7 @@
     {
       "app_id": 1285190,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 69.0,
+      "avg_viewers": 49.0,
       "max_viewers": 69
     },
     {
@@ -5961,7 +5961,7 @@
     {
       "app_id": 1938090,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 313.0,
+      "avg_viewers": 232.0,
       "max_viewers": 313
     },
     {
@@ -6141,8 +6141,8 @@
     {
       "app_id": 3159330,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 39.0,
-      "max_viewers": 39
+      "avg_viewers": 40.0,
+      "max_viewers": 40
     },
     {
       "app_id": 3240220,
@@ -6321,7 +6321,7 @@
     {
       "app_id": 3240220,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 37324.0,
+      "avg_viewers": 25784.0,
       "max_viewers": 37324
     },
     {
@@ -6501,7 +6501,7 @@
     {
       "app_id": 3405690,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 672.0,
+      "avg_viewers": 651.0,
       "max_viewers": 672
     },
     {
@@ -6681,8 +6681,8 @@
     {
       "app_id": 3472040,
       "snapshot_date": "2026-12-24",
-      "avg_viewers": 123.0,
-      "max_viewers": 123
+      "avg_viewers": 132.0,
+      "max_viewers": 140
     }
   ],
   "twitch_vs_players": [
@@ -6690,62 +6690,62 @@
       "app_id": 3240220,
       "name": "Grand Theft Auto V Enhanced",
       "readings": 44,
-      "avg_viewers": 70687.0,
-      "avg_players": 55319.0,
-      "viewers_per_player": 1.278,
+      "avg_viewers": 70631.0,
+      "avg_players": 55203.0,
+      "viewers_per_player": 1.279,
       "correlation": 0.63
     },
     {
       "app_id": 1091500,
       "name": "Cyberpunk 2077",
       "readings": 44,
-      "avg_viewers": 1500.0,
-      "avg_players": 48619.0,
+      "avg_viewers": 1483.0,
+      "avg_players": 48423.0,
       "viewers_per_player": 0.031,
-      "correlation": 0.41
+      "correlation": 0.43
     },
     {
       "app_id": 3405690,
       "name": "EA Sports FC 26",
       "readings": 44,
-      "avg_viewers": 673.0,
-      "avg_players": 14746.0,
+      "avg_viewers": 680.0,
+      "avg_players": 14735.0,
       "viewers_per_player": 0.046,
-      "correlation": -0.02
+      "correlation": -0.05
     },
     {
       "app_id": 289070,
       "name": "Sid Meier's Civilization VI",
       "readings": 44,
-      "avg_viewers": 213.0,
-      "avg_players": 26254.0,
+      "avg_viewers": 217.0,
+      "avg_players": 26362.0,
       "viewers_per_player": 0.008,
-      "correlation": 0.31
+      "correlation": 0.29
     },
     {
       "app_id": 1938090,
       "name": "Call of Duty",
       "readings": 44,
-      "avg_viewers": 204.0,
-      "avg_players": 66009.0,
+      "avg_viewers": 205.0,
+      "avg_players": 65869.0,
       "viewers_per_player": 0.003,
-      "correlation": 0.0
+      "correlation": 0.01
     },
     {
       "app_id": 3472040,
       "name": "NBA 2K26",
       "readings": 44,
-      "avg_viewers": 108.0,
-      "avg_players": 5575.0,
-      "viewers_per_player": 0.019,
+      "avg_viewers": 109.0,
+      "avg_players": 5572.0,
+      "viewers_per_player": 0.02,
       "correlation": -0.53
     },
     {
       "app_id": 1285190,
       "name": "Borderlands 4",
       "readings": 44,
-      "avg_viewers": 63.0,
-      "avg_players": 3073.0,
+      "avg_viewers": 62.0,
+      "avg_players": 3100.0,
       "viewers_per_player": 0.02,
       "correlation": 0.34
     },
@@ -6754,21 +6754,26 @@
       "name": "Assassin's Creed Shadows",
       "readings": 44,
       "avg_viewers": 42.0,
-      "avg_players": 1998.0,
+      "avg_players": 2018.0,
       "viewers_per_player": 0.021,
-      "correlation": 0.12
+      "correlation": 0.1
     },
     {
       "app_id": 1295660,
       "name": "Sid Meier's Civilization VII",
       "readings": 44,
       "avg_viewers": 32.0,
-      "avg_players": 6651.0,
+      "avg_players": 6671.0,
       "viewers_per_player": 0.005,
       "correlation": 0.48
     }
   ],
   "recent_runs": [
+    {
+      "finished_at": "2026-12-24T07:43:57.325825+00:00",
+      "status": "success",
+      "rows_loaded": 133
+    },
     {
       "finished_at": "2026-12-24T01:27:08.699415+00:00",
       "status": "success",
@@ -7003,83 +7008,78 @@
       "finished_at": "2026-12-08T17:02:46.562385+00:00",
       "status": "success",
       "rows_loaded": 132
-    },
-    {
-      "finished_at": "2026-12-08T05:23:02.333544+00:00",
-      "status": "success",
-      "rows_loaded": 243
     }
   ],
   "launch_watch": [
     {
       "snapshot_date": "2026-12-24",
-      "app_id": 1174180,
-      "name": "Red Dead Redemption 2",
-      "after_launch": true,
-      "avg_players": 35959.0,
-      "pre_launch_avg": 25513.0,
-      "change_vs_pre_launch_pct": 40.9,
-      "gta6_twitch_viewers": 46112.0
-    },
-    {
-      "snapshot_date": "2026-12-24",
       "app_id": 3240220,
       "name": "Grand Theft Auto V Enhanced",
       "after_launch": true,
-      "avg_players": 28814.0,
+      "avg_players": 36996.0,
       "pre_launch_avg": 62179.0,
-      "change_vs_pre_launch_pct": -53.7,
-      "gta6_twitch_viewers": 46112.0
+      "change_vs_pre_launch_pct": -40.5,
+      "gta6_twitch_viewers": 35873.0
+    },
+    {
+      "snapshot_date": "2026-12-24",
+      "app_id": 1174180,
+      "name": "Red Dead Redemption 2",
+      "after_launch": true,
+      "avg_players": 34374.0,
+      "pre_launch_avg": 25513.0,
+      "change_vs_pre_launch_pct": 34.7,
+      "gta6_twitch_viewers": 35873.0
     },
     {
       "snapshot_date": "2026-12-24",
       "app_id": 271590,
       "name": "Grand Theft Auto V Legacy",
       "after_launch": true,
-      "avg_players": 26607.0,
+      "avg_players": 29916.0,
       "pre_launch_avg": 63598.0,
-      "change_vs_pre_launch_pct": -58.2,
-      "gta6_twitch_viewers": 46112.0
+      "change_vs_pre_launch_pct": -53.0,
+      "gta6_twitch_viewers": 35873.0
     },
     {
       "snapshot_date": "2026-12-24",
       "app_id": 289070,
       "name": "Sid Meier's Civilization VI",
       "after_launch": true,
-      "avg_players": 21715.0,
+      "avg_players": 22944.0,
       "pre_launch_avg": 22492.0,
-      "change_vs_pre_launch_pct": -3.5,
-      "gta6_twitch_viewers": 46112.0
+      "change_vs_pre_launch_pct": 2.0,
+      "gta6_twitch_viewers": 35873.0
     },
     {
       "snapshot_date": "2026-12-24",
       "app_id": 1295660,
       "name": "Sid Meier's Civilization VII",
       "after_launch": true,
-      "avg_players": 6824.0,
+      "avg_players": 5978.0,
       "pre_launch_avg": 7459.0,
-      "change_vs_pre_launch_pct": -8.5,
-      "gta6_twitch_viewers": 46112.0
-    },
-    {
-      "snapshot_date": "2026-12-24",
-      "app_id": 1285190,
-      "name": "Borderlands 4",
-      "after_launch": true,
-      "avg_players": 4137.0,
-      "pre_launch_avg": 3753.0,
-      "change_vs_pre_launch_pct": 10.2,
-      "gta6_twitch_viewers": 46112.0
+      "change_vs_pre_launch_pct": -19.9,
+      "gta6_twitch_viewers": 35873.0
     },
     {
       "snapshot_date": "2026-12-24",
       "app_id": 3472040,
       "name": "NBA 2K26",
       "after_launch": true,
-      "avg_players": 3070.0,
+      "avg_players": 4333.0,
       "pre_launch_avg": 4175.0,
-      "change_vs_pre_launch_pct": -26.5,
-      "gta6_twitch_viewers": 46112.0
+      "change_vs_pre_launch_pct": 3.8,
+      "gta6_twitch_viewers": 35873.0
+    },
+    {
+      "snapshot_date": "2026-12-24",
+      "app_id": 1285190,
+      "name": "Borderlands 4",
+      "after_launch": true,
+      "avg_players": 3504.0,
+      "pre_launch_avg": 3753.0,
+      "change_vs_pre_launch_pct": -6.7,
+      "gta6_twitch_viewers": 35873.0
     },
     {
       "snapshot_date": "2026-12-23",
@@ -9605,20 +9605,6 @@
   "forecast_series": [
     {
       "app_id": 271590,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 31036.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 271590,
-      "hour": "2026-12-22T07:00:00+00:00",
-      "actual": null,
-      "forecast": 34762.0,
-      "model": "naive_24h"
-    },
-    {
-      "app_id": 271590,
       "hour": "2026-12-22T14:00:00+00:00",
       "actual": 64924.0,
       "forecast": null,
@@ -9697,7 +9683,7 @@
     {
       "app_id": 271590,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 33224.0,
       "forecast": 33950.0,
       "model": "naive_24h"
     },
@@ -9723,17 +9709,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 289070,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 22575.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 289070,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 271590,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 21932.0,
+      "forecast": 33224.0,
       "model": "naive_24h"
     },
     {
@@ -9816,7 +9795,7 @@
     {
       "app_id": 289070,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 24172.0,
       "forecast": 22960.0,
       "model": "naive_24h"
     },
@@ -9842,17 +9821,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 1091500,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 34431.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 1091500,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 289070,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 33585.0,
+      "forecast": 24172.0,
       "model": "naive_24h"
     },
     {
@@ -9935,7 +9907,7 @@
     {
       "app_id": 1091500,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 34641.0,
       "forecast": 33459.0,
       "model": "naive_24h"
     },
@@ -9961,17 +9933,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 1174180,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 31764.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 1174180,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 1091500,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 31647.0,
+      "forecast": 34641.0,
       "model": "naive_24h"
     },
     {
@@ -10054,7 +10019,7 @@
     {
       "app_id": 1174180,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 32788.0,
       "forecast": 31723.0,
       "model": "naive_24h"
     },
@@ -10080,17 +10045,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 1285190,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 2601.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 1285190,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 1174180,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 2312.0,
+      "forecast": 32788.0,
       "model": "naive_24h"
     },
     {
@@ -10173,7 +10131,7 @@
     {
       "app_id": 1285190,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 2870.0,
       "forecast": 2474.0,
       "model": "naive_24h"
     },
@@ -10199,17 +10157,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 1295660,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 4807.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 1295660,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 1285190,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 4511.0,
+      "forecast": 2870.0,
       "model": "naive_24h"
     },
     {
@@ -10292,7 +10243,7 @@
     {
       "app_id": 1295660,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 5132.0,
       "forecast": 4854.0,
       "model": "naive_24h"
     },
@@ -10318,17 +10269,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 1938090,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 45397.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 1938090,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 1295660,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 45671.0,
+      "forecast": 5132.0,
       "model": "naive_24h"
     },
     {
@@ -10411,7 +10355,7 @@
     {
       "app_id": 1938090,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 47447.0,
       "forecast": 43671.0,
       "model": "naive_24h"
     },
@@ -10437,17 +10381,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 3159330,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 1506.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 3159330,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 1938090,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 1538.0,
+      "forecast": 47447.0,
       "model": "naive_24h"
     },
     {
@@ -10530,7 +10467,7 @@
     {
       "app_id": 3159330,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 1634.0,
       "forecast": 1548.0,
       "model": "naive_24h"
     },
@@ -10556,17 +10493,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 3240220,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 43561.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 3240220,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 3159330,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 46255.0,
+      "forecast": 1634.0,
       "model": "naive_24h"
     },
     {
@@ -10649,7 +10579,7 @@
     {
       "app_id": 3240220,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 45178.0,
       "forecast": 44507.0,
       "model": "naive_24h"
     },
@@ -10675,17 +10605,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 3405690,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 8235.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 3405690,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 3240220,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 7871.0,
+      "forecast": 45178.0,
       "model": "naive_24h"
     },
     {
@@ -10768,7 +10691,7 @@
     {
       "app_id": 3405690,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 8906.0,
       "forecast": 8479.0,
       "model": "naive_24h"
     },
@@ -10794,17 +10717,10 @@
       "model": "naive_24h"
     },
     {
-      "app_id": 3472040,
-      "hour": "2026-12-22T06:00:00+00:00",
-      "actual": 5332.0,
-      "forecast": null,
-      "model": null
-    },
-    {
-      "app_id": 3472040,
-      "hour": "2026-12-22T07:00:00+00:00",
+      "app_id": 3405690,
+      "hour": "2026-12-25T07:00:00+00:00",
       "actual": null,
-      "forecast": 5214.0,
+      "forecast": 8906.0,
       "model": "naive_24h"
     },
     {
@@ -10887,7 +10803,7 @@
     {
       "app_id": 3472040,
       "hour": "2026-12-24T07:00:00+00:00",
-      "actual": null,
+      "actual": 5596.0,
       "forecast": 5433.0,
       "model": "naive_24h"
     },
@@ -10911,68 +10827,75 @@
       "actual": null,
       "forecast": 3070.0,
       "model": "naive_24h"
+    },
+    {
+      "app_id": 3472040,
+      "hour": "2026-12-25T07:00:00+00:00",
+      "actual": null,
+      "forecast": 5596.0,
+      "model": "naive_24h"
     }
   ],
   "forecast_accuracy": [
     {
       "app_id": 3240220,
       "name": "Grand Theft Auto V Enhanced",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 2.0,
+      "champion_mape_pct": 1.9,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 2.0,
+      "baseline_mape_pct": 1.9,
       "skill": 0.0
     },
     {
       "app_id": 3472040,
       "name": "NBA 2K26",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 2.2,
+      "champion_mape_pct": 2.4,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 2.2,
+      "baseline_mape_pct": 2.4,
       "skill": 0.0
     },
     {
       "app_id": 3405690,
       "name": "EA Sports FC 26",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 2.7,
+      "champion_mape_pct": 3.2,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 2.7,
+      "baseline_mape_pct": 3.2,
       "skill": 0.0
     },
     {
       "app_id": 271590,
       "name": "Grand Theft Auto V Legacy",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 4.8,
+      "champion_mape_pct": 4.1,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 4.8,
+      "baseline_mape_pct": 4.1,
       "skill": 0.0
     },
     {
       "app_id": 1174180,
       "name": "Red Dead Redemption 2",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 5.2,
+      "champion_mape_pct": 4.7,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 5.2,
+      "baseline_mape_pct": 4.7,
       "skill": 0.0
     },
     {
-      "app_id": 1938090,
-      "name": "Call of Duty",
-      "hours_scored": 3,
+      "app_id": 1091500,
+      "name": "Cyberpunk 2077",
+      "hours_scored": 4,
       "champion": "naive_24h",
       "champion_mape_pct": 6.1,
       "seasonal_mape_pct": null,
@@ -10981,58 +10904,58 @@
       "skill": 0.0
     },
     {
-      "app_id": 1091500,
-      "name": "Cyberpunk 2077",
-      "hours_scored": 3,
+      "app_id": 1938090,
+      "name": "Call of Duty",
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 6.9,
+      "champion_mape_pct": 6.5,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 6.9,
+      "baseline_mape_pct": 6.5,
       "skill": 0.0
     },
     {
       "app_id": 289070,
       "name": "Sid Meier's Civilization VI",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 7.2,
+      "champion_mape_pct": 6.6,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 7.2,
+      "baseline_mape_pct": 6.6,
       "skill": 0.0
     },
     {
       "app_id": 3159330,
       "name": "Assassin's Creed Shadows",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 7.8,
+      "champion_mape_pct": 7.1,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 7.8,
+      "baseline_mape_pct": 7.1,
       "skill": 0.0
     },
     {
       "app_id": 1295660,
       "name": "Sid Meier's Civilization VII",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 9.5,
+      "champion_mape_pct": 8.5,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 9.5,
+      "baseline_mape_pct": 8.5,
       "skill": 0.0
     },
     {
       "app_id": 1285190,
       "name": "Borderlands 4",
-      "hours_scored": 3,
+      "hours_scored": 4,
       "champion": "naive_24h",
-      "champion_mape_pct": 14.6,
+      "champion_mape_pct": 14.4,
       "seasonal_mape_pct": null,
       "ensemble_mape_pct": null,
-      "baseline_mape_pct": 14.6,
+      "baseline_mape_pct": 14.4,
       "skill": 0.0
     }
   ],
@@ -11044,10 +10967,10 @@
       "sale_end": "2026-12-24",
       "discount_pct": 67,
       "pre_avg_players": 2097.0,
-      "sale_avg_players": 3686.0,
-      "raw_change_pct": 75.8,
-      "control_change_pct": -9.4,
-      "lift_pct_points": 85.1
+      "sale_avg_players": 3596.0,
+      "raw_change_pct": 71.4,
+      "control_change_pct": -9.5,
+      "lift_pct_points": 80.9
     },
     {
       "app_id": 1295660,
@@ -11056,10 +10979,10 @@
       "sale_end": "2026-12-24",
       "discount_pct": 50,
       "pre_avg_players": 5838.0,
-      "sale_avg_players": 7027.0,
-      "raw_change_pct": 20.4,
-      "control_change_pct": -9.4,
-      "lift_pct_points": 29.8
+      "sale_avg_players": 6907.0,
+      "raw_change_pct": 18.3,
+      "control_change_pct": -9.5,
+      "lift_pct_points": 27.8
     },
     {
       "app_id": 289070,
@@ -11068,10 +10991,10 @@
       "sale_end": "2026-12-24",
       "discount_pct": 90,
       "pre_avg_players": 26067.0,
-      "sale_avg_players": 26569.0,
-      "raw_change_pct": 1.9,
-      "control_change_pct": -9.4,
-      "lift_pct_points": 11.3
+      "sale_avg_players": 26745.0,
+      "raw_change_pct": 2.6,
+      "control_change_pct": -9.5,
+      "lift_pct_points": 12.1
     },
     {
       "app_id": 1091500,
@@ -11080,10 +11003,10 @@
       "sale_end": "2026-12-24",
       "discount_pct": 70,
       "pre_avg_players": 49998.0,
-      "sale_avg_players": 47389.0,
-      "raw_change_pct": -5.2,
-      "control_change_pct": -9.4,
-      "lift_pct_points": 4.2
+      "sale_avg_players": 46978.0,
+      "raw_change_pct": -6.0,
+      "control_change_pct": -9.5,
+      "lift_pct_points": 3.5
     },
     {
       "app_id": 1174180,
@@ -11092,10 +11015,10 @@
       "sale_end": "2026-12-24",
       "discount_pct": 75,
       "pre_avg_players": 49132.0,
-      "sale_avg_players": 44499.0,
-      "raw_change_pct": -9.4,
-      "control_change_pct": -9.4,
-      "lift_pct_points": 0.0
+      "sale_avg_players": 44273.0,
+      "raw_change_pct": -9.9,
+      "control_change_pct": -9.5,
+      "lift_pct_points": -0.4
     },
     {
       "app_id": 3159330,
@@ -11104,10 +11027,10 @@
       "sale_end": "2026-12-24",
       "discount_pct": 60,
       "pre_avg_players": 1220.0,
-      "sale_avg_players": 1970.0,
-      "raw_change_pct": 61.4,
+      "sale_avg_players": 1972.0,
+      "raw_change_pct": 61.6,
       "control_change_pct": -6.3,
-      "lift_pct_points": 67.8
+      "lift_pct_points": 67.9
     },
     {
       "app_id": 1091500,
@@ -11152,10 +11075,10 @@
       "sale_end": "2026-12-24",
       "discount_pct": 56,
       "pre_avg_players": 71071.0,
-      "sale_avg_players": 65055.0,
-      "raw_change_pct": -8.5,
-      "control_change_pct": -14.8,
-      "lift_pct_points": 6.3
+      "sale_avg_players": 65319.0,
+      "raw_change_pct": -8.1,
+      "control_change_pct": -14.7,
+      "lift_pct_points": 6.7
     }
   ],
   "top100": [
@@ -11164,66 +11087,66 @@
       "app_id": 730,
       "name": "Counter-Strike 2",
       "publisher_group": "Other",
-      "current_players": 575044,
-      "daily_peak": 1211235,
+      "current_players": 594614,
+      "daily_peak": 1311476,
       "last_week_rank": 1,
-      "share_of_top100_pct": 13.74,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 13.97,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 2,
       "app_id": 570,
       "name": "Dota 2",
       "publisher_group": "Other",
-      "current_players": 370462,
-      "daily_peak": 766594,
+      "current_players": 418705,
+      "daily_peak": 769977,
       "last_week_rank": 2,
-      "share_of_top100_pct": 8.85,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 9.84,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 3,
       "app_id": 578080,
       "name": "PUBG: BATTLEGROUNDS",
       "publisher_group": "Other",
-      "current_players": 113466,
-      "daily_peak": 817795,
+      "current_players": 372964,
+      "daily_peak": 841541,
       "last_week_rank": 3,
-      "share_of_top100_pct": 2.71,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 8.76,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 4,
       "app_id": 431960,
       "name": "Wallpaper Engine",
       "publisher_group": "Other",
-      "current_players": 57293,
-      "daily_peak": 113204,
+      "current_players": 77463,
+      "daily_peak": 111934,
       "last_week_rank": 5,
-      "share_of_top100_pct": 1.37,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 1.82,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 5,
       "app_id": 2694490,
       "name": "Path of Exile 2",
       "publisher_group": "Other",
-      "current_players": 344932,
-      "daily_peak": 500435,
+      "current_players": 252070,
+      "daily_peak": 477631,
       "last_week_rank": 4,
-      "share_of_top100_pct": 8.24,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 5.92,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 6,
       "app_id": 4262460,
       "name": "ROB RUN",
       "publisher_group": "Other",
-      "current_players": 266656,
-      "daily_peak": 396526,
+      "current_players": 139782,
+      "daily_peak": 380250,
       "last_week_rank": 6,
-      "share_of_top100_pct": 6.37,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 3.28,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 7,
@@ -11231,1033 +11154,1033 @@
       "name": "Deadlock",
       "publisher_group": "Other",
       "current_players": null,
-      "daily_peak": 196637,
+      "daily_peak": 203085,
       "last_week_rank": 7,
       "share_of_top100_pct": null,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 8,
       "app_id": 1172470,
       "name": "Apex Legends\u2122",
       "publisher_group": "Other",
-      "current_players": 48333,
-      "daily_peak": 197101,
+      "current_players": 81559,
+      "daily_peak": 204289,
       "last_week_rank": 8,
-      "share_of_top100_pct": 1.16,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 1.92,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 9,
       "app_id": 2868840,
       "name": "Slay the Spire 2",
       "publisher_group": "Other",
-      "current_players": 56386,
-      "daily_peak": 118332,
+      "current_players": 68743,
+      "daily_peak": 117735,
       "last_week_rank": 9,
-      "share_of_top100_pct": 1.35,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 1.62,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 10,
       "app_id": 236390,
       "name": "War Thunder",
       "publisher_group": "Other",
-      "current_players": 48067,
-      "daily_peak": 109404,
-      "last_week_rank": 11,
-      "share_of_top100_pct": 1.15,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 48635,
+      "daily_peak": 111040,
+      "last_week_rank": 10,
+      "share_of_top100_pct": 1.14,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 11,
       "app_id": 359550,
       "name": "Tom Clancy's Rainbow Six Siege",
       "publisher_group": "Other",
-      "current_players": 80780,
-      "daily_peak": 90528,
-      "last_week_rank": 10,
-      "share_of_top100_pct": 1.93,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 52632,
+      "daily_peak": 93345,
+      "last_week_rank": 11,
+      "share_of_top100_pct": 1.24,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 12,
       "app_id": 2767030,
       "name": "Marvel Rivals",
       "publisher_group": "Other",
-      "current_players": 72269,
-      "daily_peak": 77640,
-      "last_week_rank": 16,
-      "share_of_top100_pct": 1.73,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 48583,
+      "daily_peak": 77589,
+      "last_week_rank": 15,
+      "share_of_top100_pct": 1.14,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 13,
-      "app_id": 1938090,
-      "name": "Call of Duty",
-      "publisher_group": "Competitor",
-      "current_players": 64277,
-      "daily_peak": 71669,
-      "last_week_rank": 14,
-      "share_of_top100_pct": 1.54,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 14,
-      "app_id": 322170,
-      "name": "Geometry Dash",
-      "publisher_group": "Other",
-      "current_players": 40441,
-      "daily_peak": 56600,
-      "last_week_rank": 19,
-      "share_of_top100_pct": 0.97,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 15,
       "app_id": 381210,
       "name": "Dead by Daylight",
       "publisher_group": "Other",
-      "current_players": 41754,
-      "daily_peak": 59124,
-      "last_week_rank": 17,
-      "share_of_top100_pct": 1.0,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 32038,
+      "daily_peak": 59109,
+      "last_week_rank": 14,
+      "share_of_top100_pct": 0.75,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 14,
+      "app_id": 1938090,
+      "name": "Call of Duty",
+      "publisher_group": "Competitor",
+      "current_players": 47447,
+      "daily_peak": 72007,
+      "last_week_rank": 13,
+      "share_of_top100_pct": 1.11,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 15,
+      "app_id": 322170,
+      "name": "Geometry Dash",
+      "publisher_group": "Other",
+      "current_players": 24383,
+      "daily_peak": 57582,
+      "last_week_rank": 20,
+      "share_of_top100_pct": 0.57,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 16,
       "app_id": 413150,
       "name": "Stardew Valley",
       "publisher_group": "Other",
-      "current_players": 37148,
-      "daily_peak": 105533,
-      "last_week_rank": 27,
-      "share_of_top100_pct": 0.89,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 53370,
+      "daily_peak": 105359,
+      "last_week_rank": 28,
+      "share_of_top100_pct": 1.25,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 17,
-      "app_id": 230410,
-      "name": "Warframe",
-      "publisher_group": "Other",
-      "current_players": 58068,
-      "daily_peak": 82432,
-      "last_week_rank": 12,
-      "share_of_top100_pct": 1.39,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 18,
-      "app_id": 252490,
-      "name": "Rust",
-      "publisher_group": "Other",
-      "current_players": 66426,
-      "daily_peak": 114430,
-      "last_week_rank": 26,
-      "share_of_top100_pct": 1.59,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 19,
-      "app_id": 2357570,
-      "name": "Overwatch\u00ae",
-      "publisher_group": "Other",
-      "current_players": 45373,
-      "daily_peak": 51102,
-      "last_week_rank": 18,
-      "share_of_top100_pct": 1.08,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 20,
-      "app_id": 105600,
-      "name": "Terraria",
-      "publisher_group": "Other",
-      "current_players": 23134,
-      "daily_peak": 48004,
-      "last_week_rank": 29,
-      "share_of_top100_pct": 0.55,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 21,
-      "app_id": 3240220,
-      "name": "Grand Theft Auto V Enhanced",
-      "publisher_group": "Take-Two",
-      "current_players": 28814,
-      "daily_peak": 87308,
-      "last_week_rank": 20,
-      "share_of_top100_pct": 0.69,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 22,
       "app_id": 553850,
       "name": "HELLDIVERS\u2122 2",
       "publisher_group": "Other",
-      "current_players": 31911,
-      "daily_peak": 41352,
-      "last_week_rank": 21,
+      "current_players": 24607,
+      "daily_peak": 47761,
+      "last_week_rank": 19,
+      "share_of_top100_pct": 0.58,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 18,
+      "app_id": 230410,
+      "name": "Warframe",
+      "publisher_group": "Other",
+      "current_players": 52858,
+      "daily_peak": 79954,
+      "last_week_rank": 12,
+      "share_of_top100_pct": 1.24,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 19,
+      "app_id": 252490,
+      "name": "Rust",
+      "publisher_group": "Other",
+      "current_players": 56128,
+      "daily_peak": 108378,
+      "last_week_rank": 26,
+      "share_of_top100_pct": 1.32,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 20,
+      "app_id": 2357570,
+      "name": "Overwatch\u00ae",
+      "publisher_group": "Other",
+      "current_players": 32304,
+      "daily_peak": 49779,
+      "last_week_rank": 18,
       "share_of_top100_pct": 0.76,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 21,
+      "app_id": 105600,
+      "name": "Terraria",
+      "publisher_group": "Other",
+      "current_players": 26269,
+      "daily_peak": 47093,
+      "last_week_rank": 30,
+      "share_of_top100_pct": 0.62,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 22,
+      "app_id": 3240220,
+      "name": "Grand Theft Auto V Enhanced",
+      "publisher_group": "Take-Two",
+      "current_players": 45178,
+      "daily_peak": 84934,
+      "last_week_rank": 22,
+      "share_of_top100_pct": 1.06,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 23,
-      "app_id": 550,
-      "name": "Left 4 Dead 2",
-      "publisher_group": "Other",
-      "current_players": 26950,
-      "daily_peak": 51574,
-      "last_week_rank": 37,
-      "share_of_top100_pct": 0.64,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 24,
       "app_id": 1973530,
       "name": "Limbus Company",
       "publisher_group": "Other",
-      "current_players": 6022,
-      "daily_peak": 42750,
-      "last_week_rank": 22,
-      "share_of_top100_pct": 0.14,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 69159,
+      "daily_peak": 44651,
+      "last_week_rank": 21,
+      "share_of_top100_pct": 1.62,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 24,
+      "app_id": 550,
+      "name": "Left 4 Dead 2",
+      "publisher_group": "Other",
+      "current_players": 24778,
+      "daily_peak": 51084,
+      "last_week_rank": 37,
+      "share_of_top100_pct": 0.58,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 25,
-      "app_id": 1174180,
-      "name": "Red Dead Redemption 2",
-      "publisher_group": "Take-Two",
-      "current_players": 35959,
-      "daily_peak": 60042,
-      "last_week_rank": 24,
-      "share_of_top100_pct": 0.86,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 26,
-      "app_id": 1091500,
-      "name": "Cyberpunk 2077",
-      "publisher_group": "Competitor",
-      "current_players": 40173,
-      "daily_peak": 58127,
-      "last_week_rank": 23,
-      "share_of_top100_pct": 0.96,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 27,
       "app_id": 440,
       "name": "Team Fortress 2",
       "publisher_group": "Other",
-      "current_players": 100816,
-      "daily_peak": 126483,
+      "current_players": 88366,
+      "daily_peak": 122182,
+      "last_week_rank": 23,
+      "share_of_top100_pct": 2.08,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 26,
+      "app_id": 1174180,
+      "name": "Red Dead Redemption 2",
+      "publisher_group": "Take-Two",
+      "current_players": 32788,
+      "daily_peak": 59381,
       "last_week_rank": 25,
-      "share_of_top100_pct": 2.41,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.77,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 27,
+      "app_id": 1091500,
+      "name": "Cyberpunk 2077",
+      "publisher_group": "Competitor",
+      "current_players": 34641,
+      "daily_peak": 57709,
+      "last_week_rank": 24,
+      "share_of_top100_pct": 0.81,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 28,
       "app_id": 250900,
       "name": "The Binding of Isaac: Rebirth",
       "publisher_group": "Other",
-      "current_players": 23098,
-      "daily_peak": 37626,
-      "last_week_rank": 28,
-      "share_of_top100_pct": 0.55,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 20540,
+      "daily_peak": 37792,
+      "last_week_rank": 27,
+      "share_of_top100_pct": 0.48,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 29,
       "app_id": 4080220,
       "name": "EA SPORTS FC\u2122 27",
       "publisher_group": "Other",
-      "current_players": 36905,
-      "daily_peak": 62337,
-      "last_week_rank": 34,
-      "share_of_top100_pct": 0.88,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 22323,
+      "daily_peak": 62157,
+      "last_week_rank": 35,
+      "share_of_top100_pct": 0.52,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 30,
       "app_id": 227300,
       "name": "Euro Truck Simulator 2",
       "publisher_group": "Other",
-      "current_players": 16793,
-      "daily_peak": 46321,
-      "last_week_rank": 36,
-      "share_of_top100_pct": 0.4,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 15451,
+      "daily_peak": 46516,
+      "last_week_rank": 34,
+      "share_of_top100_pct": 0.36,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 31,
       "app_id": 1030300,
       "name": "Hollow Knight: Silksong",
       "publisher_group": "Other",
-      "current_players": 27694,
-      "daily_peak": 43480,
-      "last_week_rank": 13,
-      "share_of_top100_pct": 0.66,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 22868,
+      "daily_peak": 45022,
+      "last_week_rank": 17,
+      "share_of_top100_pct": 0.54,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 32,
       "app_id": 438100,
       "name": "VRChat",
       "publisher_group": "Other",
-      "current_players": 44191,
-      "daily_peak": 57481,
-      "last_week_rank": 30,
-      "share_of_top100_pct": 1.06,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 47396,
+      "daily_peak": 57206,
+      "last_week_rank": 31,
+      "share_of_top100_pct": 1.11,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 33,
-      "app_id": 4150720,
-      "name": "Drunken Goddess Reflux",
-      "publisher_group": "Other",
-      "current_players": 9381,
-      "daily_peak": 26500,
-      "last_week_rank": 15,
-      "share_of_top100_pct": 0.22,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 34,
-      "app_id": 322330,
-      "name": "Don't Starve Together",
-      "publisher_group": "Other",
-      "current_players": 12229,
-      "daily_peak": 54850,
-      "last_week_rank": 42,
-      "share_of_top100_pct": 0.29,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 35,
       "app_id": 1203220,
       "name": "NARAKA: BLADEPOINT",
       "publisher_group": "Other",
-      "current_players": 7665,
-      "daily_peak": 74643,
+      "current_players": 29914,
+      "daily_peak": 75967,
       "last_week_rank": 47,
-      "share_of_top100_pct": 0.18,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.7,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 34,
+      "app_id": 284160,
+      "name": "BeamNG.drive",
+      "publisher_group": "Other",
+      "current_players": 12661,
+      "daily_peak": 31893,
+      "last_week_rank": 29,
+      "share_of_top100_pct": 0.3,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 35,
+      "app_id": 322330,
+      "name": "Don't Starve Together",
+      "publisher_group": "Other",
+      "current_players": 26716,
+      "daily_peak": 54256,
+      "last_week_rank": 42,
+      "share_of_top100_pct": 0.63,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 36,
       "app_id": 271590,
       "name": "Grand Theft Auto V Legacy",
       "publisher_group": "Take-Two",
-      "current_players": 26607,
-      "daily_peak": 65012,
-      "last_week_rank": 31,
-      "share_of_top100_pct": 0.64,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 33224,
+      "daily_peak": 65306,
+      "last_week_rank": 33,
+      "share_of_top100_pct": 0.78,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 37,
-      "app_id": 284160,
-      "name": "BeamNG.drive",
-      "publisher_group": "Other",
-      "current_players": 17912,
-      "daily_peak": 30892,
-      "last_week_rank": 32,
-      "share_of_top100_pct": 0.43,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 38,
       "app_id": 2807960,
       "name": "Battlefield\u2122 6",
       "publisher_group": "Other",
-      "current_players": 19886,
-      "daily_peak": 32588,
-      "last_week_rank": 39,
-      "share_of_top100_pct": 0.48,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 15618,
+      "daily_peak": 31903,
+      "last_week_rank": 40,
+      "share_of_top100_pct": 0.37,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "app_id": 1623730,
       "name": "Palworld",
       "publisher_group": "Other",
-      "current_players": 35830,
-      "daily_peak": 72067,
-      "last_week_rank": 33,
-      "share_of_top100_pct": 0.86,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 42471,
+      "daily_peak": 69913,
+      "last_week_rank": 32,
+      "share_of_top100_pct": 1.0,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
-      "rank": 40,
-      "app_id": 2507950,
-      "name": "Delta Force",
-      "publisher_group": "Other",
-      "current_players": 21997,
-      "daily_peak": 81123,
-      "last_week_rank": 35,
-      "share_of_top100_pct": 0.53,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 41,
+      "rank": 39,
       "app_id": 108600,
       "name": "Project Zomboid",
       "publisher_group": "Other",
-      "current_players": 33459,
-      "daily_peak": 46058,
-      "last_week_rank": 38,
-      "share_of_top100_pct": 0.8,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 27522,
+      "daily_peak": 45588,
+      "last_week_rank": 39,
+      "share_of_top100_pct": 0.65,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 40,
+      "app_id": 4150720,
+      "name": "Drunken Goddess Reflux",
+      "publisher_group": "Other",
+      "current_players": 11313,
+      "daily_peak": 23166,
+      "last_week_rank": 16,
+      "share_of_top100_pct": 0.27,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 41,
+      "app_id": 2507950,
+      "name": "Delta Force",
+      "publisher_group": "Other",
+      "current_players": 40181,
+      "daily_peak": 80063,
+      "last_week_rank": 36,
+      "share_of_top100_pct": 0.94,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 42,
       "app_id": 3241660,
       "name": "R.E.P.O.",
       "publisher_group": "Other",
-      "current_players": 14708,
-      "daily_peak": 30795,
-      "last_week_rank": 44,
-      "share_of_top100_pct": 0.35,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 11425,
+      "daily_peak": 30686,
+      "last_week_rank": 41,
+      "share_of_top100_pct": 0.27,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 43,
       "app_id": 1086940,
       "name": "Baldur's Gate 3",
       "publisher_group": "Other",
-      "current_players": 35764,
-      "daily_peak": 45401,
+      "current_players": 26654,
+      "daily_peak": 44474,
       "last_week_rank": 46,
-      "share_of_top100_pct": 0.85,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.63,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 44,
       "app_id": 1808500,
       "name": "ARC Raiders",
       "publisher_group": "Other",
-      "current_players": 32855,
-      "daily_peak": 44235,
+      "current_players": 20582,
+      "daily_peak": 43335,
       "last_week_rank": 43,
-      "share_of_top100_pct": 0.79,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.48,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 45,
-      "app_id": 394360,
-      "name": "Hearts of Iron IV",
-      "publisher_group": "Other",
-      "current_players": 21628,
-      "daily_peak": 42712,
-      "last_week_rank": 48,
-      "share_of_top100_pct": 0.52,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 46,
       "app_id": 3393110,
       "name": "AION 2",
       "publisher_group": "Other",
-      "current_players": 61731,
-      "daily_peak": 79989,
-      "last_week_rank": 41,
-      "share_of_top100_pct": 1.48,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 51640,
+      "daily_peak": 90658,
+      "last_week_rank": 38,
+      "share_of_top100_pct": 1.21,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 46,
+      "app_id": 394360,
+      "name": "Hearts of Iron IV",
+      "publisher_group": "Other",
+      "current_players": 22372,
+      "daily_peak": 43284,
+      "last_week_rank": 48,
+      "share_of_top100_pct": 0.53,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 47,
       "app_id": 1245620,
       "name": "ELDEN RING",
       "publisher_group": "Other",
-      "current_players": 24213,
-      "daily_peak": 40634,
-      "last_week_rank": 65,
-      "share_of_top100_pct": 0.58,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 23929,
+      "daily_peak": 41400,
+      "last_week_rank": 66,
+      "share_of_top100_pct": 0.56,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 48,
       "app_id": 252950,
       "name": "Rocket League\u00ae",
       "publisher_group": "Other",
-      "current_players": 22156,
-      "daily_peak": 29516,
-      "last_week_rank": 45,
-      "share_of_top100_pct": 0.53,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 10813,
+      "daily_peak": 30095,
+      "last_week_rank": 44,
+      "share_of_top100_pct": 0.25,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 49,
       "app_id": 4000,
       "name": "Garry's Mod",
       "publisher_group": "Other",
-      "current_players": 21893,
-      "daily_peak": 32432,
-      "last_week_rank": 53,
-      "share_of_top100_pct": 0.52,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 16431,
+      "daily_peak": 32397,
+      "last_week_rank": 49,
+      "share_of_top100_pct": 0.39,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 50,
       "app_id": 1281930,
       "name": "tModLoader",
       "publisher_group": "Other",
-      "current_players": 18382,
-      "daily_peak": 36785,
+      "current_players": 22124,
+      "daily_peak": 37330,
       "last_week_rank": 74,
-      "share_of_top100_pct": 0.44,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.52,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 51,
-      "app_id": 3513350,
-      "name": "Wuthering Waves",
+      "app_id": 1665460,
+      "name": "eFootball\u2122",
       "publisher_group": "Other",
-      "current_players": 12045,
-      "daily_peak": 28596,
-      "last_week_rank": 80,
-      "share_of_top100_pct": 0.29,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 8895,
+      "daily_peak": 18730,
+      "last_week_rank": 52,
+      "share_of_top100_pct": 0.21,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 52,
       "app_id": 3419430,
       "name": "Bongo Cat",
       "publisher_group": "Other",
-      "current_players": 174428,
-      "daily_peak": 205409,
+      "current_players": 185385,
+      "daily_peak": 197298,
       "last_week_rank": 51,
-      "share_of_top100_pct": 4.17,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 4.36,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 53,
-      "app_id": 1665460,
-      "name": "eFootball\u2122",
-      "publisher_group": "Other",
-      "current_players": 13389,
-      "daily_peak": 19306,
-      "last_week_rank": 55,
-      "share_of_top100_pct": 0.32,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 54,
       "app_id": 4115450,
       "name": "Phantom Blade Zero",
       "publisher_group": "Other",
-      "current_players": 8980,
-      "daily_peak": 45674,
-      "last_week_rank": 40,
-      "share_of_top100_pct": 0.21,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 20202,
+      "daily_peak": 44122,
+      "last_week_rank": 45,
+      "share_of_top100_pct": 0.47,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
-      "rank": 55,
+      "rank": 54,
       "app_id": 1867240,
       "name": "WARDOGS",
       "publisher_group": "Other",
-      "current_players": 27197,
-      "daily_peak": 38580,
-      "last_week_rank": 52,
-      "share_of_top100_pct": 0.65,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 17606,
+      "daily_peak": 37787,
+      "last_week_rank": 54,
+      "share_of_top100_pct": 0.41,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 55,
+      "app_id": 3513350,
+      "name": "Wuthering Waves",
+      "publisher_group": "Other",
+      "current_players": 11620,
+      "daily_peak": 21174,
+      "last_week_rank": 81,
+      "share_of_top100_pct": 0.27,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 56,
       "app_id": 489830,
       "name": "The Elder Scrolls V: Skyrim Special Edition",
       "publisher_group": "Other",
-      "current_players": 24424,
-      "daily_peak": 29840,
+      "current_players": 17005,
+      "daily_peak": 30196,
       "last_week_rank": 58,
-      "share_of_top100_pct": 0.58,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.4,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 57,
-      "app_id": 1222670,
-      "name": "The Sims\u2122 4",
-      "publisher_group": "Other",
-      "current_players": 22182,
-      "daily_peak": 30022,
-      "last_week_rank": 60,
-      "share_of_top100_pct": 0.53,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 58,
       "app_id": 4530370,
       "name": "Football Manager 27",
       "publisher_group": "Other",
-      "current_players": 30203,
-      "daily_peak": 61252,
+      "current_players": 26401,
+      "daily_peak": 59273,
       "last_week_rank": 59,
-      "share_of_top100_pct": 0.72,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.62,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 58,
+      "app_id": 1905180,
+      "name": "OBS Studio",
+      "publisher_group": "Other",
+      "current_players": 16852,
+      "daily_peak": 31194,
+      "last_week_rank": 56,
+      "share_of_top100_pct": 0.4,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 59,
       "app_id": 1449850,
       "name": "Yu-Gi-Oh! Master Duel",
       "publisher_group": "Other",
-      "current_players": 7971,
-      "daily_peak": 15441,
-      "last_week_rank": 49,
-      "share_of_top100_pct": 0.19,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 8891,
+      "daily_peak": 15031,
+      "last_week_rank": 50,
+      "share_of_top100_pct": 0.21,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 60,
-      "app_id": 1905180,
-      "name": "OBS Studio",
+      "app_id": 1222670,
+      "name": "The Sims\u2122 4",
       "publisher_group": "Other",
-      "current_players": 14326,
-      "daily_peak": 30774,
-      "last_week_rank": 57,
-      "share_of_top100_pct": 0.34,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 15437,
+      "daily_peak": 28629,
+      "last_week_rank": 61,
+      "share_of_top100_pct": 0.36,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 61,
       "app_id": 2246340,
       "name": "Monster Hunter Wilds",
       "publisher_group": "Other",
-      "current_players": 15030,
-      "daily_peak": 38637,
-      "last_week_rank": 54,
-      "share_of_top100_pct": 0.36,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 18424,
+      "daily_peak": 38184,
+      "last_week_rank": 53,
+      "share_of_top100_pct": 0.43,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 62,
-      "app_id": 1364780,
-      "name": "Street Fighter\u2122 6",
+      "app_id": 2483190,
+      "name": "Forza Horizon 6",
       "publisher_group": "Other",
-      "current_players": 8105,
-      "daily_peak": 32883,
-      "last_week_rank": 61,
-      "share_of_top100_pct": 0.19,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 8503,
+      "daily_peak": 18903,
+      "last_week_rank": 68,
+      "share_of_top100_pct": 0.2,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 63,
-      "app_id": 1366800,
-      "name": "Crosshair X",
+      "app_id": 1364780,
+      "name": "Street Fighter\u2122 6",
       "publisher_group": "Other",
-      "current_players": 37681,
-      "daily_peak": 46268,
-      "last_week_rank": 64,
-      "share_of_top100_pct": 0.9,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 14019,
+      "daily_peak": 32221,
+      "last_week_rank": 60,
+      "share_of_top100_pct": 0.33,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 64,
-      "app_id": 292030,
-      "name": "The Witcher 3: Wild Hunt \u2014 Remastered",
+      "app_id": 1366800,
+      "name": "Crosshair X",
       "publisher_group": "Other",
-      "current_players": 13597,
-      "daily_peak": 26847,
-      "last_week_rank": 56,
-      "share_of_top100_pct": 0.32,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 28480,
+      "daily_peak": 46586,
+      "last_week_rank": 67,
+      "share_of_top100_pct": 0.67,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 65,
-      "app_id": 261550,
-      "name": "Mount & Blade II: Bannerlord",
-      "publisher_group": "Other",
-      "current_players": 17769,
-      "daily_peak": 44837,
-      "last_week_rank": 66,
-      "share_of_top100_pct": 0.42,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 66,
       "app_id": 289070,
       "name": "Sid Meier's Civilization VI",
       "publisher_group": "Take-Two",
-      "current_players": 21899,
-      "daily_peak": 36908,
+      "current_players": 24172,
+      "daily_peak": 37276,
       "last_week_rank": 71,
-      "share_of_top100_pct": 0.52,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.57,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 66,
+      "app_id": 261550,
+      "name": "Mount & Blade II: Bannerlord",
+      "publisher_group": "Other",
+      "current_players": 24559,
+      "daily_peak": 44927,
+      "last_week_rank": 63,
+      "share_of_top100_pct": 0.58,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 67,
       "app_id": 4348910,
       "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
       "publisher_group": "Other",
-      "current_players": 15384,
-      "daily_peak": 44509,
-      "last_week_rank": 50,
-      "share_of_top100_pct": 0.37,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 27814,
+      "daily_peak": 43330,
+      "last_week_rank": 55,
+      "share_of_top100_pct": 0.65,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 68,
-      "app_id": 3405690,
-      "name": "EA Sports FC 26",
-      "publisher_group": "Competitor",
-      "current_players": 13131,
-      "daily_peak": 19643,
-      "last_week_rank": 62,
-      "share_of_top100_pct": 0.31,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "app_id": 292030,
+      "name": "The Witcher 3: Wild Hunt \u2014 Remastered",
+      "publisher_group": "Other",
+      "current_players": 11696,
+      "daily_peak": 26358,
+      "last_week_rank": 57,
+      "share_of_top100_pct": 0.27,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 69,
-      "app_id": 2483190,
-      "name": "Forza Horizon 6",
-      "publisher_group": "Other",
-      "current_players": 8278,
-      "daily_peak": 12872,
-      "last_week_rank": 72,
-      "share_of_top100_pct": 0.2,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "app_id": 3405690,
+      "name": "EA Sports FC 26",
+      "publisher_group": "Competitor",
+      "current_players": 8906,
+      "daily_peak": 19410,
+      "last_week_rank": 62,
+      "share_of_top100_pct": 0.21,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 70,
-      "app_id": 1426210,
-      "name": "It Takes Two",
-      "publisher_group": "Other",
-      "current_players": 4338,
-      "daily_peak": 42543,
-      "last_week_rank": 102,
-      "share_of_top100_pct": 0.1,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 71,
-      "app_id": 221100,
-      "name": "DayZ",
-      "publisher_group": "Other",
-      "current_players": 29251,
-      "daily_peak": 48683,
-      "last_week_rank": 69,
-      "share_of_top100_pct": 0.7,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 72,
-      "app_id": 892970,
-      "name": "Valheim",
-      "publisher_group": "Other",
-      "current_players": 21800,
-      "daily_peak": 34350,
-      "last_week_rank": 68,
-      "share_of_top100_pct": 0.52,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 73,
       "app_id": 367520,
       "name": "Hollow Knight",
       "publisher_group": "Other",
-      "current_players": 11275,
-      "daily_peak": 20865,
-      "last_week_rank": 77,
-      "share_of_top100_pct": 0.27,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 11260,
+      "daily_peak": 20893,
+      "last_week_rank": 80,
+      "share_of_top100_pct": 0.26,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
-      "rank": 74,
+      "rank": 71,
+      "app_id": 1426210,
+      "name": "It Takes Two",
+      "publisher_group": "Other",
+      "current_players": 10696,
+      "daily_peak": 42371,
+      "last_week_rank": 107,
+      "share_of_top100_pct": 0.25,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 72,
+      "app_id": 221100,
+      "name": "DayZ",
+      "publisher_group": "Other",
+      "current_players": 21513,
+      "daily_peak": 47792,
+      "last_week_rank": 72,
+      "share_of_top100_pct": 0.51,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 73,
       "app_id": 291550,
       "name": "Brawlhalla",
       "publisher_group": "Other",
-      "current_players": 12068,
-      "daily_peak": 13772,
-      "last_week_rank": 67,
-      "share_of_top100_pct": 0.29,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 6440,
+      "daily_peak": 13970,
+      "last_week_rank": 65,
+      "share_of_top100_pct": 0.15,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 74,
+      "app_id": 892970,
+      "name": "Valheim",
+      "publisher_group": "Other",
+      "current_players": 12792,
+      "daily_peak": 32852,
+      "last_week_rank": 70,
+      "share_of_top100_pct": 0.3,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 75,
       "app_id": 3527290,
       "name": "PEAK",
       "publisher_group": "Other",
-      "current_players": 9357,
-      "daily_peak": 17215,
-      "last_week_rank": 94,
-      "share_of_top100_pct": 0.22,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 8091,
+      "daily_peak": 17031,
+      "last_week_rank": 96,
+      "share_of_top100_pct": 0.19,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 76,
-      "app_id": 2399830,
-      "name": "ARK: Survival Ascended",
-      "publisher_group": "Other",
-      "current_players": 29277,
-      "daily_peak": 37225,
-      "last_week_rank": 79,
-      "share_of_top100_pct": 0.7,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 77,
-      "app_id": 5335510,
-      "name": "Moon Sweepers",
-      "publisher_group": "Other",
-      "current_players": 22102,
-      "daily_peak": 30248,
-      "last_week_rank": 169,
-      "share_of_top100_pct": 0.53,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 78,
       "app_id": 2300320,
       "name": "Farming Simulator 25",
       "publisher_group": "Other",
-      "current_players": 15380,
-      "daily_peak": 38176,
+      "current_players": 12012,
+      "daily_peak": 38883,
       "last_week_rank": 82,
-      "share_of_top100_pct": 0.37,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.28,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
-      "rank": 79,
+      "rank": 77,
       "app_id": 1144200,
       "name": "Ready or Not",
       "publisher_group": "Other",
-      "current_players": 7985,
-      "daily_peak": 16296,
-      "last_week_rank": 97,
+      "current_players": 8021,
+      "daily_peak": 16431,
+      "last_week_rank": 98,
       "share_of_top100_pct": 0.19,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 78,
+      "app_id": 244210,
+      "name": "Assetto Corsa",
+      "publisher_group": "Other",
+      "current_players": 5157,
+      "daily_peak": 13775,
+      "last_week_rank": 83,
+      "share_of_top100_pct": 0.12,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 79,
+      "app_id": 1142710,
+      "name": "Total War: WARHAMMER III",
+      "publisher_group": "Other",
+      "current_players": 15254,
+      "daily_peak": 27387,
+      "last_week_rank": 90,
+      "share_of_top100_pct": 0.36,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 80,
       "app_id": 294100,
       "name": "RimWorld",
       "publisher_group": "Other",
-      "current_players": 22211,
-      "daily_peak": 31437,
-      "last_week_rank": 78,
-      "share_of_top100_pct": 0.53,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 21541,
+      "daily_peak": 31439,
+      "last_week_rank": 76,
+      "share_of_top100_pct": 0.51,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 81,
-      "app_id": 244210,
-      "name": "Assetto Corsa",
+      "app_id": 5335510,
+      "name": "Moon Sweepers",
       "publisher_group": "Other",
-      "current_players": 8018,
-      "daily_peak": 13667,
-      "last_week_rank": 85,
-      "share_of_top100_pct": 0.19,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 13788,
+      "daily_peak": 29585,
+      "last_week_rank": 178,
+      "share_of_top100_pct": 0.32,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 82,
-      "app_id": 739630,
-      "name": "Phasmophobia",
-      "publisher_group": "Other",
-      "current_players": 9596,
-      "daily_peak": 15845,
-      "last_week_rank": 73,
-      "share_of_top100_pct": 0.23,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 83,
-      "app_id": 1142710,
-      "name": "Total War: WARHAMMER III",
-      "publisher_group": "Other",
-      "current_players": 17329,
-      "daily_peak": 26875,
-      "last_week_rank": 90,
-      "share_of_top100_pct": 0.41,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
-    },
-    {
-      "rank": 84,
       "app_id": 1326470,
       "name": "Sons Of The Forest",
       "publisher_group": "Other",
-      "current_players": 10185,
-      "daily_peak": 28171,
+      "current_players": 11043,
+      "daily_peak": 28818,
       "last_week_rank": -1,
-      "share_of_top100_pct": 0.24,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 0.26,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
-      "rank": 85,
+      "rank": 83,
+      "app_id": 739630,
+      "name": "Phasmophobia",
+      "publisher_group": "Other",
+      "current_players": 5920,
+      "daily_peak": 15122,
+      "last_week_rank": 77,
+      "share_of_top100_pct": 0.14,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 84,
       "app_id": 3678970,
       "name": "TBH: Task Bar Hero",
       "publisher_group": "Other",
-      "current_players": 54496,
-      "daily_peak": 70676,
+      "current_players": 59065,
+      "daily_peak": 69615,
       "last_week_rank": 75,
-      "share_of_top100_pct": 1.3,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "share_of_top100_pct": 1.39,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
+    },
+    {
+      "rank": 85,
+      "app_id": 2399830,
+      "name": "ARK: Survival Ascended",
+      "publisher_group": "Other",
+      "current_players": 17491,
+      "daily_peak": 36700,
+      "last_week_rank": 84,
+      "share_of_top100_pct": 0.41,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 86,
       "app_id": 960090,
       "name": "Bloons TD 6",
       "publisher_group": "Other",
-      "current_players": 10633,
-      "daily_peak": 10992,
-      "last_week_rank": 76,
-      "share_of_top100_pct": 0.25,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 7042,
+      "daily_peak": 12163,
+      "last_week_rank": 78,
+      "share_of_top100_pct": 0.17,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 87,
       "app_id": 813780,
       "name": "Age of Empires II: Definitive Edition",
       "publisher_group": "Other",
-      "current_players": 15973,
-      "daily_peak": 22580,
-      "last_week_rank": 88,
-      "share_of_top100_pct": 0.38,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 11786,
+      "daily_peak": 22093,
+      "last_week_rank": 87,
+      "share_of_top100_pct": 0.28,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 88,
       "app_id": 594650,
       "name": "Hunt: Showdown 1896",
       "publisher_group": "Other",
-      "current_players": 8207,
-      "daily_peak": 27806,
-      "last_week_rank": 81,
-      "share_of_top100_pct": 0.2,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 9818,
+      "daily_peak": 26788,
+      "last_week_rank": 79,
+      "share_of_top100_pct": 0.23,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 89,
       "app_id": 4126040,
       "name": "Aniimo",
       "publisher_group": "Other",
-      "current_players": 11182,
-      "daily_peak": 16466,
-      "last_week_rank": 70,
-      "share_of_top100_pct": 0.27,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 1687,
+      "daily_peak": 15290,
+      "last_week_rank": 73,
+      "share_of_top100_pct": 0.04,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 90,
-      "app_id": 2272360,
-      "name": "Warhammer 40,000: Dawn of War IV",
+      "app_id": 2183900,
+      "name": "Warhammer 40,000: Space Marine 2",
       "publisher_group": "Other",
-      "current_players": 11948,
-      "daily_peak": 18159,
-      "last_week_rank": 63,
-      "share_of_top100_pct": 0.29,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 9329,
+      "daily_peak": 17196,
+      "last_week_rank": 104,
+      "share_of_top100_pct": 0.22,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 91,
-      "app_id": 2073850,
-      "name": "THE FINALS",
+      "app_id": 1818450,
+      "name": "STALZONE",
       "publisher_group": "Other",
-      "current_players": 11461,
-      "daily_peak": 14821,
-      "last_week_rank": 87,
-      "share_of_top100_pct": 0.27,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 13229,
+      "daily_peak": 34383,
+      "last_week_rank": 86,
+      "share_of_top100_pct": 0.31,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 92,
       "app_id": 251570,
       "name": "7 Days to Die",
       "publisher_group": "Other",
-      "current_players": 15378,
-      "daily_peak": 25624,
-      "last_week_rank": 92,
-      "share_of_top100_pct": 0.37,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 14316,
+      "daily_peak": 25889,
+      "last_week_rank": 93,
+      "share_of_top100_pct": 0.34,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 93,
-      "app_id": 1818450,
-      "name": "STALZONE",
+      "app_id": 5099290,
+      "name": "Dub Night Live",
       "publisher_group": "Other",
-      "current_players": 7618,
-      "daily_peak": 32546,
-      "last_week_rank": 84,
-      "share_of_top100_pct": 0.18,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 9554,
+      "daily_peak": 17264,
+      "last_week_rank": 171,
+      "share_of_top100_pct": 0.22,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 94,
-      "app_id": 2622380,
-      "name": "ELDEN RING NIGHTREIGN",
+      "app_id": 2272360,
+      "name": "Warhammer 40,000: Dawn of War IV",
       "publisher_group": "Other",
-      "current_players": 8999,
-      "daily_peak": 31279,
-      "last_week_rank": 116,
-      "share_of_top100_pct": 0.22,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 8137,
+      "daily_peak": 17896,
+      "last_week_rank": 69,
+      "share_of_top100_pct": 0.19,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 95,
-      "app_id": 534380,
-      "name": "Dying Light 2 Stay Human: Reloaded Edition",
+      "app_id": 2622380,
+      "name": "ELDEN RING NIGHTREIGN",
       "publisher_group": "Other",
-      "current_players": 8283,
-      "daily_peak": 25847,
-      "last_week_rank": 106,
-      "share_of_top100_pct": 0.2,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 12726,
+      "daily_peak": 30742,
+      "last_week_rank": 117,
+      "share_of_top100_pct": 0.3,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 96,
-      "app_id": 2183900,
-      "name": "Warhammer 40,000: Space Marine 2",
+      "app_id": 2073850,
+      "name": "THE FINALS",
       "publisher_group": "Other",
-      "current_players": 9349,
-      "daily_peak": 15447,
-      "last_week_rank": 109,
-      "share_of_top100_pct": 0.22,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 7443,
+      "daily_peak": 15010,
+      "last_week_rank": 88,
+      "share_of_top100_pct": 0.17,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 97,
-      "app_id": 218620,
-      "name": "PAYDAY 2",
+      "app_id": 534380,
+      "name": "Dying Light 2 Stay Human: Reloaded Edition",
       "publisher_group": "Other",
-      "current_players": 7511,
-      "daily_peak": 14298,
-      "last_week_rank": 149,
-      "share_of_top100_pct": 0.18,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 11647,
+      "daily_peak": 25106,
+      "last_week_rank": 106,
+      "share_of_top100_pct": 0.27,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 98,
-      "app_id": 2073620,
-      "name": "Arena Breakout: Infinite",
+      "app_id": 218620,
+      "name": "PAYDAY 2",
       "publisher_group": "Other",
-      "current_players": 11918,
-      "daily_peak": 22197,
-      "last_week_rank": 93,
-      "share_of_top100_pct": 0.28,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 7493,
+      "daily_peak": 12330,
+      "last_week_rank": 158,
+      "share_of_top100_pct": 0.18,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 99,
       "app_id": 4162040,
       "name": "Zenless Zone Zero",
       "publisher_group": "Other",
-      "current_players": 4782,
-      "daily_peak": 6937,
-      "last_week_rank": 83,
-      "share_of_top100_pct": 0.11,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 4394,
+      "daily_peak": 6912,
+      "last_week_rank": 85,
+      "share_of_top100_pct": 0.1,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     },
     {
       "rank": 100,
-      "app_id": 714010,
-      "name": "Aimlabs",
+      "app_id": 3932890,
+      "name": "Escape from Tarkov",
       "publisher_group": "Other",
-      "current_players": 2341,
-      "daily_peak": 5550,
-      "last_week_rank": 91,
-      "share_of_top100_pct": 0.06,
-      "captured_at": "2026-12-24T01:24:06.086106+00:00"
+      "current_players": 18443,
+      "daily_peak": 32968,
+      "last_week_rank": 99,
+      "share_of_top100_pct": 0.43,
+      "captured_at": "2026-12-24T07:41:06.543638+00:00"
     }
   ],
   "top100_share": [
@@ -12912,20 +12835,20 @@
     {
       "snapshot_date": "2026-12-24",
       "publisher_group": "Competitor",
-      "avg_players": 117581.0,
-      "share_pct": 2.81
+      "avg_players": 104288.0,
+      "share_pct": 2.46
     },
     {
       "snapshot_date": "2026-12-24",
       "publisher_group": "Other",
-      "avg_players": 3953341.0,
-      "share_pct": 94.48
+      "avg_players": 4012734.0,
+      "share_pct": 94.61
     },
     {
       "snapshot_date": "2026-12-24",
       "publisher_group": "Take-Two",
-      "avg_players": 113279.0,
-      "share_pct": 2.71
+      "avg_players": 124321.0,
+      "share_pct": 2.93
     }
   ],
   "review_themes": [
